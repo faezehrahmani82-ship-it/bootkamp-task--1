@@ -1,0 +1,18 @@
+@font-face {
+    font-family: "vazirmatn";
+    font-weight: 500;
+    src: url(/assets/fonts/Vazirmatn-Regular.woff2);
+}
+
+@font-face {
+    font-family: "vazirmatn";
+    font-weight: 700;
+    src: url(/assets/fonts/Vazirmatn-Bold.woff2);
+}
+
+
+
+body,button,input{
+    font-family: "vazirmatn";
+    
+}
